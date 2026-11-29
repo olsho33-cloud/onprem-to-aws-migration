@@ -6,8 +6,12 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
+# 패키지 목록 갱신
+# libzstd1 보안 취약점 패치
 # RDS TLS 연결에 필요한 인증서 설치
 RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
+       --only-upgrade libzstd1 \
     && apt-get install -y --no-install-recommends \
        ca-certificates curl \
     && curl --fail --silent --show-error --location \
