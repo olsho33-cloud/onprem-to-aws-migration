@@ -52,7 +52,7 @@ data "aws_iam_policy_document" "github_assume_role" {
       # 해당 IAM Role을 사용할 수 있도록 제한
 
       values = [
-        "repo:${var.github_owner}/${var.github_repository}:ref:refs/heads/${var.github_branch}"
+        "repo:${var.github_owner}@292767241/${var.github_repository}@1476966287:ref:refs/heads/${var.github_branch}"
       ]
     }
   }
