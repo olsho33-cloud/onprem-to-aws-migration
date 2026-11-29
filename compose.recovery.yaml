@@ -1,0 +1,11 @@
+services:
+  app:
+    environment:
+
+      # 기존 PostgreSQL 컨테이너는 유지하고
+      # 애플리케이션의 연결 대상 DB만 변경
+
+      DB_NAME: orders_recovery
+
+      # 데이터 검증 완료 전에는 쓰기 차단 유지
+      READ_ONLY: "${RECOVERY_READ_ONLY:-true}"

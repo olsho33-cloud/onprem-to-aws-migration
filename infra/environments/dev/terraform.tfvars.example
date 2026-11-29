@@ -1,0 +1,13 @@
+# [프로젝트별 수정]
+aws_region  = "ap-northeast-2"
+aws_profile = "project"
+
+project_name = "onprem-migration"
+environment  = "dev"
+
+# [프로젝트별 수정]
+vpc_cidr = "10.40.0.0/16"
+
+# ALB 구축 전까지 외부 접근 차단
+# 추후 본인의 공인 IP/32 추가
+allowed_client_cidrs = []

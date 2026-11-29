@@ -1,0 +1,6 @@
+application_image_tag     = "v2"
+application_desired_count = 1
+application_read_only     = true
+
+# [환경별 수정] 본인의 Public IPv4/32 입력
+allowed_client_cidrs = []

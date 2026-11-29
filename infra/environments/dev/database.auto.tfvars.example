@@ -1,0 +1,13 @@
+# [비용 관련 수정]
+db_instance_class    = "db.t4g.micro"
+db_allocated_storage = 20
+db_multi_az          = false
+
+# [프로젝트별 수정]
+db_engine_version = "16"
+db_name           = "orders"
+
+# [운영 환경에서는 변경 권장]
+db_backup_retention_period = 1
+db_deletion_protection     = false
+db_skip_final_snapshot     = true

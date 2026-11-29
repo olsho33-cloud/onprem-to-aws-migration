@@ -1,0 +1,32 @@
+# 환경 변수 및 인증 정보
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+
+# Python 실행 및 가상 환경 파일
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Terraform 상태 및 민감 정보
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.tfplan
+crash.log
+
+# 데이터베이스 백업 및 마이그레이션 결과
+*.dump
+*.backup
+backups/
+artifacts/
+
+# 운영 데이터 및 첨부 파일
+onprem/files/*
+!onprem/files/.gitkeep
