@@ -94,7 +94,7 @@ jobs:
 
       - name: Build application image
         run: |
-          docker build \
+          docker build --pull \
             --platform linux/amd64 \
             -t migration-app:ci \
             app
